@@ -1,0 +1,23 @@
+{
+  "device": "cuda",
+  "steps": 32,
+  "speed": 0.8,
+  "rvc_enabled": true,
+  "rvc_device": "cuda:0",
+  "references": {
+    "neutral": {
+      "audio": "references/neutral.wav",
+      "text": "Он маленький, с антенной. Я хотела бы его с собой взять, когда пойду на прогулку."
+    },
+    "happy": {
+      "audio": "references/happy.wav",
+      "text": "Невероятен! Твои пальцы – это нечто!"
+    }
+  },
+  "whisper_device": "cuda:0",
+  "ending_budget": 0.45,
+  "protect_last_word": true,
+  "chuckle_enabled": false,
+  "chuckle_clips": [],
+  "chuckle_cooldown_seconds": 45
+}

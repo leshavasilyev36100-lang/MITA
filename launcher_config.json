@@ -1,0 +1,8 @@
+{
+  "tts": "qwen",
+  "microphone": true,
+  "require_wake_word": true,
+  "mic_threshold": 2000,
+  "short_dialogue": true,
+  "dialogue_seconds": 30
+}

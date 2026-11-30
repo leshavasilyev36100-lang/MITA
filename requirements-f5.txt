@@ -1,0 +1,6 @@
+f5-tts==1.1.9
+numpy==1.26.4
+transformers==4.46.3
+x-transformers==1.44.4
+gradio==5.23.3
+huggingface-hub==0.36.0

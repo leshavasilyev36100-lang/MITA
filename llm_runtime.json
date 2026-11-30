@@ -1,0 +1,6 @@
+{
+  "num_ctx": 4096,
+  "keep_alive": "10m",
+  "keep_qwen_on_gpu": true,
+  "model": "ministral-3:8b-instruct-2512-q4_K_M"
+}

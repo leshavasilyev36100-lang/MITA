@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "prefill_seconds": 6.0,
+  "lookahead_seconds": 0.64,
+  "pitch": 0
+}

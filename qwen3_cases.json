@@ -1,0 +1,26 @@
+[
+  {
+    "name": "01_neutral",
+    "text": "У меня тоже всё в порядке. Чем ты сегодня занимался?",
+    "speaker": "Serena",
+    "instruct": "Speak naturally in Russian in a warm, calm conversational voice, at a comfortable unhurried pace. Keep word endings complete. No laughter or added sounds."
+  },
+  {
+    "name": "02_emphasis",
+    "text": "У меня тоже всё в порядке. Чем ты сегодня занимался?",
+    "speaker": "Serena",
+    "instruct": "Speak naturally in Russian in a warm, calm conversational voice at an unhurried pace. In the first sentence gently emphasize the word 'тоже'. In the second sentence gently emphasize the word 'ты'. Use natural Russian question intonation and clear sentence endings. Keep all word endings complete. Avoid theatrical delivery, laughter or added sounds."
+  },
+  {
+    "name": "03_statement",
+    "text": "Я рада, что ты вернулся. Сегодня мы можем спокойно поговорить.",
+    "speaker": "Serena",
+    "instruct": "Speak Russian warmly and conversationally, as if talking quietly to one person. Use a comfortable unhurried pace and a natural falling intonation to finish each statement. Keep the delivery restrained and word endings complete. No laughter or extra words."
+  },
+  {
+    "name": "04_endings",
+    "text": "Мне нравится с тобой разговаривать. Расскажи, как продвигается работа.",
+    "speaker": "Serena",
+    "instruct": "Speak natural conversational Russian in a relaxed, warm voice. Keep the pace unhurried. Clearly finish each word and each sentence, including the final vowel in 'работа'. Finish the reply with a relaxed falling intonation. No laughter or additional sounds."
+  }
+]
